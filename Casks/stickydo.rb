@@ -1,5 +1,5 @@
 cask "stickydo" do
-  version "1.0.0"
+  version "1.1"
   sha256 "a9811834a1ca292e72eff4fa8e614895b2cc78b1bbee0cdb4ad0fa437daabe3b"
 
   url "https://github.com/enyoghasim/homebrew-stickydo/releases/download/v#{version}/StickyDo-v#{version}.zip"
